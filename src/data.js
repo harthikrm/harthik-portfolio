@@ -278,7 +278,7 @@ export const competitions = [
 
 export const about = {
   body:
-    "I'm Harthik — an engineer who likes the unglamorous parts of AI: the ingestion jobs, the eval suites, the memory models, the deployment plumbing. I'd rather ship one system that holds up under real users than ten demos. Away from the keyboard: golf, poker, chess, fishing, camping, cooking, cricket, soccer and Formula 1.",
+    "I'm Harthik, an engineer who likes the unglamorous parts of AI: the ingestion jobs, the eval suites, the memory models, the deployment plumbing. I'd rather ship one system that holds up under real users than ten demos. AFK: golf, poker, chess, fishing, camping, cooking, cricket, soccer and Formula 1.",
   capabilities: [
     { label: "Languages & Databases", items: "Python, SQL, R, JavaScript, TypeScript, PostgreSQL, MySQL, pgvector, DuckDB" },
     { label: "Data Engineering & Analytics", items: "ETL/ELT, data modelling, Airflow, dbt, Pandas, Power BI, Tableau, A/B testing" },
