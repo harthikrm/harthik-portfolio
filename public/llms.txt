@@ -1,0 +1,37 @@
+# Harthik Mallichetty
+
+> AI engineer and data engineer in Dallas, TX. Founder of Room, a multi-model AI workspace. Builds production LLM systems, RAG pipelines, and the data infrastructure underneath. MS in Business Analytics and Artificial Intelligence, University of Texas at Dallas (May 2026). Open to AI, data and ML engineering roles.
+
+Portfolio: https://www.harthik.dev
+Contact: hrmallichetty@gmail.com
+GitHub: https://github.com/harthikrm
+LinkedIn: https://www.linkedin.com/in/harthikmallichetty
+Medium: https://medium.com/@hrmallichetty
+
+## Current roles
+
+- Handshake AI — AI Trainer, Software Engineer & AI Evaluation (Oct 2026–present, remote): adversarial LLM evaluation across visual, quantitative and multi-step reasoning tasks.
+- Room — Founder & AI Engineer (May 2026–present, Dallas): multi-model AI workspace that preserves project decisions and context across independent AI conversations. Private early access; marketing site at https://joinaroom.app.
+
+## Selected work
+
+- [Room](https://joinaroom.app): multi-model AI workspace — GPT, Claude and Gemini side by side over one confirmed project memory; validated through 971 automated tests.
+- [Signal](https://signal.harthik.dev): AI financial research platform — natural-language Q&A over SEC filings, Airflow/dbt/pgvector pipeline, 10-step RAG workflow.
+- Code Sentinel: fine-tuned Mistral-7B code reviewer (QLoRA, 143K examples), +6.1% relative BERTScore F1 over GPT-4o-mini on held-out review generation; https://github.com/harthikrm/code-sentinel
+- [Mylonite](https://github.com/harthikrm/mylonite): concurrency-testing harness for services backed by Redis/Valkey — delay-only proxy over store commands, plain-code contract oracle, pre-registered AI-vs-baseline evaluation.
+
+## Papers
+
+- [Let the Solver Choose Its Data (ARC Prize 2026)](https://www.harthik.dev/papers/arc2026_let_the_solver_choose_its_data.pdf): likelihood-band selection of synthetic ARC-AGI-2 tasks, and why held-out loss is the wrong signal.
+- [Fewer Executions, More Seconds (Mylonite preprint)](https://www.harthik.dev/papers/mylonite_fewer_executions_more_seconds.pdf): pre-registered evaluation of LLM-planned concurrency experiments for key-value-store services.
+- [Measure the Harness First (Gemma 4 Developer Agent)](https://www.harthik.dev/papers/measure_the_harness_first.pdf): environment validity, localisation and budget for a configuration-only Gemma 4 software-engineering agent.
+
+## Competitions
+
+- ARC Prize 2026 (ARC-AGI-2), Kaggle — Bronze Medal, 2026
+- Gemma 4 Developer Agent, Kaggle — 2026
+- Meta Global AI Hackathon — 2026
+
+## Resume
+
+- [Resume (PDF)](https://www.harthik.dev/Harthik_Mallichetty_Resume.pdf)
