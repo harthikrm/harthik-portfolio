@@ -161,6 +161,22 @@ export const archive = [
 
 export const experience = [
   {
+    company: "Handshake AI",
+    location: "Remote",
+    period: "OCT 2026 — PRESENT",
+    roles: [
+      {
+        title: "AI Trainer — Software Engineer & AI Evaluation",
+        period: "",
+        points: [
+          "Designed and executed 100+ adversarial LLM evaluations across visual, quantitative, and multi-step reasoning tasks, achieving a 93% evaluation acceptance rate through ground-truth verification and quality review.",
+          "Achieved an 86% model failure discovery rate by developing challenging evaluation scenarios and documenting reasoning errors, factual inaccuracies, and instruction-following failures.",
+          "Evaluated coding-agent responses for technical correctness, clarity, and instruction adherence, contributing structured feedback to improve model reliability and communication.",
+        ],
+      },
+    ],
+  },
+  {
     company: "Room",
     location: "Dallas, TX",
     period: "MAY 2026 — PRESENT",
@@ -255,7 +271,7 @@ export const writing = [
 ];
 
 export const competitions = [
-  { name: "ARC AGI 2", detail: "2026" },
+  { name: "ARC AGI 2", detail: "Bronze Medal · 220/3543 — 2026" },
   { name: "Gemma 4 Developer Agent", detail: "2026" },
   { name: "Meta Global AI Hackathon", detail: "2026" },
 ];
