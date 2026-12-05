@@ -271,7 +271,7 @@ export const writing = [
 ];
 
 export const competitions = [
-  { name: "ARC AGI 2", detail: "Bronze Medal · 220/3543 — 2026" },
+  { name: "ARC AGI 2", medal: "Bronze Medal", medalUrl: "/certificates/arc_prize_2026_bronze_medal.webp", detail: "2026" },
   { name: "Gemma 4 Developer Agent", detail: "2026" },
   { name: "Meta Global AI Hackathon", detail: "2026" },
 ];

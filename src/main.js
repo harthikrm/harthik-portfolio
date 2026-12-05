@@ -204,7 +204,7 @@ const renderWriting = () => `
         ${competitions.map((c) => `
           <div class="comp-row">
             <span class="comp-name">${esc(c.name)}</span>
-            <span class="mono mono-dim">${esc(c.detail).toUpperCase()}</span>
+            <span class="mono mono-dim">${c.medal ? `<a class="comp-medal" href="${c.medalUrl}" target="_blank" rel="noopener noreferrer">${esc(c.medal).toUpperCase()} ↗</a> — ` : ''}${esc(c.detail).toUpperCase()}</span>
           </div>`).join('')}
       </div>
     </div>
